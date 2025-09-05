@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pokédex</h1>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html" class="active">Início</a></li>
+                <li><a href="detalhes.html">Detalhes</a></li>
+                <li><a href="desenvolvedor.html">Desenvolvedor</a></li>
+            </ul>
+        </nav>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Buscar Pokémon por nome ou número">
+            <button id="search-button">Buscar</button>
+        </div>
+    </header>
+    
+    <main>
+        <div class="pokemon-container" id="pokemon-container">
+            <!-- Os cards de Pokémon serão inseridos aqui via JavaScript -->
+        </div>
+        
+        <div class="pagination">
+            <button id="prev-button" disabled>Anterior</button>
+            <span id="current-page">Página 1</span>
+            <button id="next-button">Próximo</button>
+        </div>
+        
+        <div id="pokemon-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div id="pokemon-details">
+                    <!-- Detalhes do Pokémon serão inseridos aqui -->
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>Desenvolvido por <a href="desenvolvedor.html">Tom Soares</a> | Dados fornecidos pela <a href="https://pokeapi.co/" target="_blank">PokéAPI</a></p>
+        <div class="footer-logos">
+            <a href="https://www.thomsonreuters.com" target="_blank">
+                <img src="LogoTR.jpg" alt="Thomson Reuters" class="footer-logo">
+            </a>
+            <a href="https://ufla.br" target="_blank">
+                <img src="logoUFLA.jpg" alt="UFLA" class="footer-logo">
+            </a>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
