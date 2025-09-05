@@ -1,0 +1,14 @@
+﻿# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Ambiente virtual Python
+__pycache__/
+*.py[cod]
+*.class
+venv/
+env/
+
+# Logs e arquivos temporários
+*.log
+.temp

@@ -1,0 +1,250 @@
+/* Estilo específico para a página de favorito - Squirtle Theme */
+
+:root {
+    --squirtle-primary: #2196F3;     /* Azul principal */
+    --squirtle-secondary: #03A9F4;   /* Azul claro */
+    --squirtle-accent: #4FC3F7;      /* Azul muito claro */
+    --squirtle-dark: #1976D2;        /* Azul escuro */
+    --squirtle-shell: #795548;       /* Marrom da carapaça */
+    --squirtle-background: #E3F2FD;  /* Fundo azul claro */
+}
+
+.squirtle-theme {
+    background-color: var(--squirtle-background);
+}
+
+.squirtle-theme header {
+    background-color: var(--squirtle-primary);
+}
+
+.squirtle-theme .main-nav a:hover,
+.squirtle-theme .main-nav a.active {
+    background-color: var(--squirtle-dark);
+}
+
+.squirtle-theme footer {
+    background-color: var(--squirtle-primary);
+}
+
+/* Banner do favorito */
+.favorite-banner {
+    background: linear-gradient(135deg, var(--squirtle-primary) 0%, var(--squirtle-secondary) 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 10px 10px 0 0;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.favorite-banner h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0;
+}
+
+.favorite-badges {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.favorite-badge {
+    background-color: #FF5252;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Conteúdo da página */
+.favorite-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px 20px;
+}
+
+.favorite-container {
+    background-color: white;
+    border-radius: 0 0 10px 10px;
+    padding: 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Perfil do favorito */
+.favorite-profile {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.favorite-image {
+    flex: 0 0 300px;
+    text-align: center;
+}
+
+.favorite-image img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+}
+
+.favorite-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.favorite-info h3 {
+    color: var(--squirtle-primary);
+    margin-top: 0;
+}
+
+.favorite-reasons {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.favorite-reasons li {
+    margin-bottom: 10px;
+}
+
+/* Estatísticas */
+.favorite-stats {
+    margin-bottom: 40px;
+}
+
+.favorite-stats h3, 
+.evolution-chain h3,
+.water-pokemon h3 {
+    color: var(--squirtle-primary);
+    border-bottom: 2px solid var(--squirtle-accent);
+    padding-bottom: 10px;
+    margin-top: 30px;
+}
+
+.favorite-stats h4 {
+    margin-top: 20px;
+    color: var(--squirtle-dark);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.stat-item {
+    background-color: #f5f5f5;
+    border-left: 4px solid var(--squirtle-primary);
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.stat-label {
+    font-weight: bold;
+    font-size: 0.9em;
+    color: #666;
+}
+
+.stat-value {
+    font-size: 1.1em;
+    margin-top: 5px;
+}
+
+/* Base stats */
+.base-stats .stat-bar-inner {
+    background-color: var(--squirtle-primary);
+}
+
+/* Linha evolutiva */
+.evolution-chain {
+    margin-bottom: 40px;
+}
+
+.evolution-stages {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.evolution-pokemon {
+    flex: 0 1 150px;
+    text-align: center;
+}
+
+.evolution-pokemon img {
+    width: 120px;
+    height: 120px;
+}
+
+.evolution-pokemon h4 {
+    margin: 10px 0 0;
+}
+
+.evolution-pokemon p {
+    font-size: 0.9em;
+    color: #666;
+    margin: 5px 0 0;
+}
+
+.evolution-arrow {
+    font-size: 2rem;
+    color: var(--squirtle-primary);
+    display: flex;
+    align-items: center;
+}
+
+/* Grid de Pokémon de água */
+.pokemon-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.mini-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.mini-card:hover {
+    transform: translateY(-5px);
+}
+
+.mini-card img {
+    width: 100px;
+    height: 100px;
+}
+
+.mini-card h4 {
+    margin: 10px 0 0;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .favorite-profile,
+    .evolution-stages {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .favorite-info {
+        text-align: center;
+    }
+    
+    .favorite-reasons {
+        text-align: left;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
